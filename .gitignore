@@ -1,0 +1,20 @@
+# Instacart data (download from Kaggle; not redistributed here)
+data/*.csv
+data_synthetic/
+
+# Generated caches and trial runs
+cache_*/
+results_synth/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
